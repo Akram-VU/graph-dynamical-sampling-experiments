@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and the software."
+title: "Reconstructing Graph Signals from Noisy Dynamical Samples: code for the numerical experiments"
+type: software
+version: "1.0"
+date-released: 2026-12-29
+license: MIT
+repository-code: "https://github.com/Akram-VU/graph-dynamical-sampling-experiments"
+authors:
+  - family-names: Aldroubi
+    given-names: Akram
+    affiliation: Vanderbilt University
+  - family-names: Bailey
+    given-names: Victor
+  - family-names: Krishtal
+    given-names: Ilya
+    affiliation: Northern Illinois University
+  - family-names: Miller
+    given-names: Brendan
+  - family-names: Petrosyan
+    given-names: Armenak
+preferred-citation:
+  type: article
+  title: "Reconstructing Graph Signals from Noisy Dynamical Samples"
+  authors:
+    - family-names: Aldroubi
+      given-names: Akram
+    - family-names: Bailey
+      given-names: Victor
+    - family-names: Krishtal
+      given-names: Ilya
+    - family-names: Miller
+      given-names: Brendan
+    - family-names: Petrosyan
+      given-names: Armenak
+  year: 2024
+  identifiers:
+    - type: other
+      value: "arXiv:2411.12670"
