@@ -1,0 +1,132 @@
+|V|                                           15        30        45        60        75       100       200       400
+problems                                     100       100       100       100       100       100       100        20
+s                                              6         8        12        12        12        12        12        12
+dim PW                                         4         6        10        10        10        10        10        10
+optimum known (brute force)                    1         1         0         0         0         0         0         0
+Wo-Bi never worse than init                    1         1         1         1         1         1         1         1
+
+(i) Wo-Bi from random initializations (100 per problem)
+ init value / best, median                  5.24     23.71     61.38    118.66    173.98    323.65   1344.96   3805.64
+ runs reaching best value %                   73        65        53        42        39        38        25        14
+ runs within 1% of best %                     79        75        65        54        49        49        34        29
+ runs within 5% of best %                     93        91        86        79        74        73        58        63
+ runs within 10% of best %                    98        97        94        90        89        88        78        79
+ value/best median                         1.000     1.000     1.000     1.006     1.011     1.011     1.036     1.030
+ value/best 90th pct                       1.037     1.044     1.063     1.102     1.103     1.113     1.153     1.158
+ value/best max                             1.36      1.99      2.27      2.11      2.10      2.38      1.86      1.58
+ worst of 100 runs, median                 1.034     1.090     1.173     1.268     1.268     1.216     1.275     1.300
+ distinct outputs per problem (med)            2         4         8        12        16        13        28        38
+ P(hit) per problem median                  0.83      0.67      0.54      0.34      0.30      0.32      0.20      0.07
+ problems where no run hits best               0         0         0         0         0         0         1         0
+
+single run: % of problems reaching best value | median gap to lower bound % | median trace inverse | mean | max
+ wobi hit %                                   69        72        53        45        35        39        27        15
+ relax hit %                                  85        74        68        58        48        35         3         0
+ norm hit %                                   86        74        69        60        50        35         2         0
+ exp hit %                                    82        62        56        40        33        26        10         5
+ greedy hit %                                 41        16         1         0         0         1         1         0
+ relax+ hit %                                 89        86        83        79        76        76        76        25
+ norm+ hit %                                  90        86        83        78        74        75        74        30
+ exp+ hit %                                   91        85        84        77        82        78        73        40
+ greedy+ hit %                                85        74        62        49        40        53        30        20
+ wobi gap to LB % (median)                   1.6       1.7       3.4       5.1       6.3       7.8      17.8      52.9
+ relax gap to LB % (median)                  1.0       1.7       2.5       3.6       5.2       7.1   39603.0  222473.8
+ norm gap to LB % (median)                   1.0       1.7       2.5       3.6       4.9       7.0   38464.9  243642.6
+ exp gap to LB % (median)                    1.0       2.1       2.8       4.7       6.2       8.4      27.7     100.9
+ greedy gap to LB % (median)                 3.7      10.5      47.0      58.3      79.0      87.9     216.1     197.3
+ relax+ gap to LB % (median)                 1.0       1.6       2.5       3.5       4.6       5.6      13.4      48.9
+ norm+ gap to LB % (median)                  1.0       1.6       2.5       3.5       4.5       5.6      13.5      48.9
+ exp+ gap to LB % (median)                   1.0       1.7       2.5       3.5       4.5       5.7      13.4      46.7
+ greedy+ gap to LB % (median)                1.3       2.1       2.9       4.3       6.2       6.8      16.7      52.3
+ best known gap to LB % (median)             1.0       1.6       2.4       3.4       4.3       5.6      12.8      46.3
+ wobi median                                6.63     12.08     20.14     23.90     26.88     31.14     48.33    101.65
+ relax median                               6.54     12.08     20.05     23.69     27.08     32.11  15838.55 148182.11
+ norm median                                6.54     12.08     20.05     23.69     26.81     32.36  15382.10 164739.92
+ exp median                                 6.56     12.20     20.01     23.82     27.05     31.07     51.85    132.34
+ greedy median                              6.77     13.54     29.18     35.70     45.56     53.03    129.77    190.58
+ relax+ median                              6.54     12.08     19.97     23.60     26.50     30.33     45.84     97.82
+ norm+ median                               6.54     12.08     19.97     23.60     26.50     30.33     45.84     97.82
+ exp+ median                                6.54     12.08     19.97     23.60     26.46     30.35     45.71     94.14
+ greedy+ median                             6.57     12.17     20.08     23.86     26.72     30.51     47.18     98.83
+ wobi mean                                 6.666     12.47     20.28     24.53     27.64     31.36     48.99     98.54
+ relax mean                                6.585     12.35     20.02       247      1212      3401 1.958e+29   4.3e+29
+ norm mean                                 6.584     12.35     20.01     239.9      1231      3436 1.958e+29 4.447e+29
+ exp mean                                  6.586     12.39     20.08        24     27.26     31.35      54.6      1492
+ greedy mean                               6.871     14.78     34.22     47.22     64.52     89.94     189.1     367.2
+ relax+ mean                               6.578     12.34     19.94     23.68     26.65     30.42     46.66     93.64
+ norm+ mean                                6.577     12.34     19.94     23.68     26.68     30.43     46.73      93.1
+ exp+ mean                                 6.576     12.34     19.94     23.67     26.62     30.42     46.67     91.87
+ greedy+ mean                              6.601     12.47     20.12     24.31      27.3     31.04     48.69     96.75
+ wobi max value/best                       1.273     1.409     1.164     1.494      1.32     1.242     1.418     1.367
+ relax max value/best                       1.04     1.051     1.091     459.1      1792      2777 4.046e+29 1.222e+29
+ norm max value/best                        1.04     1.051     1.091     459.1      1792      2554 4.046e+29 1.264e+29
+ exp max value/best                        1.061     1.047     1.124     1.101     1.153     1.184     2.274     112.7
+ greedy max value/best                     1.312      3.92     12.63     10.57     34.84     26.54     30.88     25.33
+ relax+ max value/best                     1.022     1.035     1.023     1.035     1.036     1.038     1.149     1.123
+ norm+ max value/best                      1.022     1.035     1.023     1.029     1.104     1.038     1.149     1.073
+ exp+ max value/best                       1.022     1.017     1.012     1.028     1.023     1.036     1.097     1.015
+ greedy+ max value/best                    1.098      1.27     1.111     1.351     1.167     1.276      1.32     1.268
+
+(ii) cost of Wo-Bi after each initialization: passes (median / max), time of Wo-Bi ms, time of initialization ms
+ random passes median                          5         7        10        11        12        12        13        14
+ random passes mean                          4.7       7.0      10.2      10.9      11.5      12.1      13.2      14.5
+ random passes max                             9        12        17        17        19        19        20        20
+ random Wo-Bi time ms                       0.42      1.00      3.44      4.73      6.15      9.94     20.53     42.87
+ relax passes median                           1         1         1         1         1         2         4         7
+ relax passes mean                           1.1       1.1       1.2       1.4       1.6       2.0       3.9       7.4
+ relax passes max                              2         3         3         3         4         5         8        13
+ relax Wo-Bi time ms                        0.16      0.21      0.42      0.66      0.89      1.62      5.84     23.49
+ relax init time ms                          2.1       4.3       9.3      18.7      38.0      95.6     573.8    4411.2
+ relax output unchanged by Wo-Bi %            91        86        80        70        60        39         3         0
+ norm passes median                            1         1         1         1         1         2         4         7
+ norm passes mean                            1.1       1.1       1.2       1.3       1.5       2.1       3.8       7.2
+ norm passes max                               2         3         3         3         4         5         8        13
+ norm Wo-Bi time ms                         0.12      0.16      0.37      0.54      0.80      1.48      5.50     22.18
+ norm init time ms                           3.0       6.2      13.9      29.5      60.7     159.8    2788.1   22547.7
+ norm output unchanged by Wo-Bi %             91        86        81        74        63        40         3         0
+ exp passes median                             1         1         1         1         2         2         2         3
+ exp passes mean                             1.1       1.3       1.4       1.5       1.6       1.8       2.2       2.8
+ exp passes max                                2         3         3         3         3         4         5         4
+ exp Wo-Bi time ms                          0.12      0.18      0.50      0.77      0.98      1.44      3.59      8.10
+ exp init time ms                            6.0      11.1      21.3      41.1      75.1     193.7    1244.5   20110.5
+ exp output unchanged by Wo-Bi %              88        73        66        52        38        31        14         5
+ greedy passes median                          1         2         4         4         5         5         5         4
+ greedy passes mean                          1.6       2.4       4.1       4.4       4.8       4.6       4.9       4.6
+ greedy passes max                             3         5         8        10         8         9         8         8
+ greedy Wo-Bi time ms                       0.15      0.31      1.32      1.98      2.57      3.70      7.28     14.63
+ greedy init time ms                         0.3       0.7       2.6       3.7       4.6       8.3      16.4      33.0
+ greedy output unchanged by Wo-Bi %           54        19         1         1         1         5         1         5
+ CCCP iterations median                        3         3         3         3         4         4        19        20
+
+(iii) exp + Wo-Bi against random restarts of Wo-Bi in the same time
+ restarts in the same time (median)           15        11         6         9        12        19        58       100
+ problems where cap of 100 reached %           0         0         0         0         0         0        23       100
+ restarts better %                             9        15        15        21        11        19        27        60
+ tie %                                        91        84        82        74        80        79        72        40
+ penalty better %                              0         1         3         5         9         2         1         0
+ restarts reach best %                        99        97        95        91        85        93        99       100
+ penalty+WoBi reach best %                    91        85        84        77        82        78        73        40
+ restarts max value/best                   1.006     1.027     1.033     1.044     1.020     1.026     1.001     1.000
+ penalty max value/best                    1.022     1.017     1.012     1.028     1.023     1.036     1.097     1.015
+
+(iii) norm + Wo-Bi against random restarts of Wo-Bi in the same time
+ restarts in the same time (median)            7         6         4         6         9        16       100       100
+ problems where cap of 100 reached %           0         0         0         0         0         2        89       100
+ restarts better %                            10        11        16        20        18        22        26        70
+ tie %                                        90        87        78        71        73        76        74        30
+ penalty better %                              0         2         6         9         9         2         0         0
+ restarts reach best %                        99        94        92        88        81        94        99       100
+ penalty+WoBi reach best %                    90        86        83        78        74        75        74        30
+ restarts max value/best                   1.006     1.046     1.036     1.089     1.060     1.017     1.001     1.000
+ penalty max value/best                    1.022     1.035     1.023     1.029     1.104     1.038     1.149     1.073
+
+(iii) relax + Wo-Bi against random restarts of Wo-Bi in the same time
+ restarts in the same time (median)            5         4         2         4         6         9        29       100
+ problems where cap of 100 reached %           0         0         0         0         0         0         0        65
+ restarts better %                            10         7        11        14        15        15        22        75
+ tie %                                        89        90        73        66        69        77        76        25
+ penalty better %                              1         3        16        20        16         8         2         0
+ restarts reach best %                        97        90        79        71        73        86        94       100
+ penalty+WoBi reach best %                    89        86        83        79        76        76        76        25
+ restarts max value/best                   1.010     1.055     1.053     1.152     1.100     1.026     1.017     1.000
+ penalty max value/best                    1.022     1.035     1.023     1.035     1.036     1.038     1.149     1.123
