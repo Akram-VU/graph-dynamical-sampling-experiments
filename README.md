@@ -146,3 +146,9 @@ The folder `variant_random_pairing` contains the summary of the same experiments
 [BJ09] S. Joshi and S. Boyd, *Sensor selection via convex optimization*, IEEE Transactions on Signal Processing 57 (2009), no. 2, 451–462.
 
 [CPR17] L. F. O. Chamon, G. J. Pappas, and A. Ribeiro, *The mean square error in Kalman filtering sensor selection is approximately supermodular*, 2017 IEEE 56th Annual Conference on Decision and Control (CDC), 2017, 343–350.
+
+## License and acknowledgment
+
+The code is released under the MIT License (see `LICENSE`). To cite it, see `CITATION.cff`. The paper is available as arXiv:2411.12670.
+
+This work was supported in part by the National Science Foundation under the collaborative grants DMS-2208030 and DMS-2208031.
